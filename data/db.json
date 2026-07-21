@@ -1,0 +1,296 @@
+{
+  "settings": {
+    "whatsappNumber": "+94718344050",
+    "paymentBank": "Bank: Bank of Ceylon (BOC)\nAccount Name: Rowdy Diamond Store\nAccount Number: 84319844201\nBranch: Colombo Fort",
+    "paymentCash": "eZcash / mCash / EasyCash: 0718344050"
+  },
+  "diamonds": [
+    {
+      "id": "uid_25",
+      "name": "25 Diamonds",
+      "price": 65,
+      "diamondsCount": "25",
+      "badge": "Eco Pack",
+      "bonusText": "Instant Delivery",
+      "type": "uid",
+      "category": "diamonds",
+      "image": "/assets/images/diamond_pouch_1784619636531.jpg"
+    },
+    {
+      "id": "uid_50",
+      "name": "50 Diamonds",
+      "price": 120,
+      "diamondsCount": "50",
+      "badge": "Lite Pack",
+      "bonusText": "Instant Delivery",
+      "type": "uid",
+      "category": "diamonds",
+      "image": "/assets/images/diamond_pouch_1784619636531.jpg"
+    },
+    {
+      "id": "uid_100",
+      "name": "100 Diamonds",
+      "price": 240,
+      "diamondsCount": "100",
+      "badge": "Popular",
+      "bonusText": "Instant Delivery",
+      "type": "uid",
+      "category": "diamonds",
+      "image": "/assets/images/diamond_pouch_1784619636531.jpg"
+    },
+    {
+      "id": "uid_115",
+      "name": "115 Diamonds",
+      "price": 270,
+      "diamondsCount": "115",
+      "badge": "Bonus Pack",
+      "bonusText": "Instant Delivery",
+      "type": "uid",
+      "category": "diamonds",
+      "image": "/assets/images/diamond_pouch_1784619636531.jpg"
+    },
+    {
+      "id": "uid_240",
+      "name": "240 Diamonds",
+      "price": 550,
+      "diamondsCount": "240",
+      "badge": "Sleek",
+      "bonusText": "Instant Delivery",
+      "type": "uid",
+      "category": "diamonds",
+      "image": "/assets/images/diamond_pouch_1784619636531.jpg"
+    },
+    {
+      "id": "uid_310",
+      "name": "310 Diamonds",
+      "price": 700,
+      "diamondsCount": "310",
+      "badge": "Best Value",
+      "bonusText": "Instant Delivery",
+      "type": "uid",
+      "category": "diamonds",
+      "image": "/assets/images/diamond_box_1784619653394.jpg"
+    },
+    {
+      "id": "uid_500",
+      "name": "500 Diamonds",
+      "price": 1150,
+      "diamondsCount": "500",
+      "badge": "Pro Choice",
+      "bonusText": "Instant Delivery",
+      "type": "uid",
+      "category": "diamonds",
+      "image": "/assets/images/diamond_box_1784619653394.jpg"
+    },
+    {
+      "id": "uid_560",
+      "name": "560 Diamonds",
+      "price": 1280,
+      "diamondsCount": "560",
+      "badge": "Heroic Pack",
+      "bonusText": "Instant Delivery",
+      "type": "uid",
+      "category": "diamonds",
+      "image": "/assets/images/diamond_box_1784619653394.jpg"
+    },
+    {
+      "id": "uid_1000",
+      "name": "1000 Diamonds",
+      "price": 2250,
+      "diamondsCount": "1000",
+      "badge": "Grand Pack",
+      "bonusText": "Instant Delivery",
+      "type": "uid",
+      "category": "diamonds",
+      "image": "/assets/images/diamond_box_1784619653394.jpg"
+    },
+    {
+      "id": "uid_1060",
+      "name": "1060 Diamonds",
+      "price": 2380,
+      "diamondsCount": "1060",
+      "badge": "Elite Choice",
+      "bonusText": "Instant Delivery",
+      "type": "uid",
+      "category": "diamonds",
+      "image": "/assets/images/diamond_box_1784619653394.jpg"
+    },
+    {
+      "id": "uid_2180",
+      "name": "2180 Diamonds",
+      "price": 4800,
+      "diamondsCount": "2180",
+      "badge": "Mythic Chest",
+      "bonusText": "Instant Delivery",
+      "type": "uid",
+      "category": "diamonds",
+      "image": "/assets/images/diamond_chest_1784619670967.jpg"
+    },
+    {
+      "id": "uid_5600",
+      "name": "5600 Diamonds",
+      "price": 12000,
+      "diamondsCount": "5600",
+      "badge": "Titan Vault",
+      "bonusText": "Instant Delivery",
+      "type": "uid",
+      "category": "diamonds",
+      "image": "/assets/images/diamond_chest_1784619670967.jpg"
+    },
+    {
+      "id": "weekly_lite",
+      "name": "Weekly Lite Membership",
+      "price": 150,
+      "diamondsCount": "Weekly Lite",
+      "badge": "Budget",
+      "bonusText": "Claim Diamonds Daily",
+      "type": "uid",
+      "category": "memberships",
+      "image": "/assets/images/weekly_lite_card_1784618989375.jpg"
+    },
+    {
+      "id": "weekly",
+      "name": "Weekly Membership",
+      "price": 599,
+      "diamondsCount": "Weekly VIP",
+      "badge": "Super Hot",
+      "bonusText": "Claim Diamonds Daily",
+      "type": "uid",
+      "category": "memberships",
+      "image": "/assets/images/weekly_member_card_1784619012672.jpg"
+    },
+    {
+      "id": "monthly",
+      "name": "Monthly Membership",
+      "price": 2999,
+      "diamondsCount": "Monthly VIP",
+      "badge": "Most Popular",
+      "bonusText": "30 Days Elite Rewards",
+      "type": "uid",
+      "category": "memberships",
+      "image": "/assets/images/monthly_member_card_1784619030049.jpg"
+    },
+    {
+      "id": "weekly_max",
+      "name": "Weekly Max",
+      "price": 750,
+      "diamondsCount": "Weekly Max",
+      "badge": "Elite Max",
+      "bonusText": "Maximum Rewards",
+      "type": "uid",
+      "category": "memberships",
+      "image": "/assets/images/weekly_max_card_1784619596153.jpg"
+    },
+    {
+      "id": "vip",
+      "name": "VIP Membership",
+      "price": 3600,
+      "diamondsCount": "VIP Super",
+      "badge": "Ultimate",
+      "bonusText": "Double Rewards Stacked",
+      "type": "uid",
+      "category": "memberships",
+      "image": "/assets/images/vip_super_pack_card_1784619049217.jpg"
+    },
+    {
+      "id": "svip",
+      "name": "SVIP Membership",
+      "price": 5400,
+      "diamondsCount": "Super VIP",
+      "badge": "S-Tier VIP",
+      "bonusText": "All Memberships Stacked",
+      "type": "uid",
+      "category": "memberships",
+      "image": "/assets/images/svip_card_1784619618525.jpg"
+    },
+    {
+      "id": "level_up_pass",
+      "name": "Level Up Pass",
+      "price": 380,
+      "diamondsCount": "Lvl Up Pass",
+      "badge": "One-Time",
+      "bonusText": "800% Return Rate",
+      "type": "uid",
+      "category": "memberships",
+      "image": "/assets/images/level_up_pass_card_1784619572481.jpg"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "acc_1",
+      "title": "Level 75 OG Cobra & Sakura Account",
+      "price": 38000,
+      "level": 75,
+      "likes": "14,800",
+      "loginType": "Facebook",
+      "image": "https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=600&auto=format&fit=crop",
+      "evoGuns": ["Cobra MP40 (Max)", "Blue Draco AK (Level 5)", "Green M1014 (Level 4)"],
+      "bundles": ["Sakura Mask & Bundle", "Hip Hop Bundle", "Green Criminal"],
+      "status": "Available"
+    },
+    {
+      "id": "acc_2",
+      "title": "Titan Scar & Megalodon Scar Max Pack",
+      "price": 24500,
+      "level": 69,
+      "likes": "9,420",
+      "loginType": "Google",
+      "image": "https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=600&auto=format&fit=crop",
+      "evoGuns": ["Megalodon Scar (Max)", "M1887 Rapper Underworld"],
+      "bundles": ["Criminal Red", "Artic Blue"],
+      "status": "Available"
+    },
+    {
+      "id": "acc_3",
+      "title": "Elite Pass Season 2 OG Master Account",
+      "price": 45000,
+      "level": 81,
+      "likes": "22,100",
+      "loginType": "VK",
+      "image": "https://images.unsplash.com/photo-1538481199705-c710c4e965fc?q=80&w=600&auto=format&fit=crop",
+      "evoGuns": ["Cobra MP40 (Max)", "Predatory Cobra", "Dragon AK (Max)", "Titan Scar"],
+      "bundles": ["Season 2 Elite Pass", "Samurai Bundle"],
+      "status": "Sold"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD_3092_FF",
+      "productType": "diamond",
+      "productId": "uid_583",
+      "productName": "530 + 53 Bonus Diamonds",
+      "price": 1650,
+      "playerUID": "84319842",
+      "customerWhatsapp": "0718344050",
+      "paymentMethod": "Bank",
+      "paymentPlan": "Full",
+      "amountPaid": 1650,
+      "status": "Completed",
+      "createdAt": "2026-07-20T10:15:00.000Z",
+      "customerUsername": "sithuviliboy"
+    }
+  ],
+  "users": [
+    {
+      "username": "sithuviliboy",
+      "gmail": "sithuvili@gmail.com",
+      "whatsapp": "0718344050",
+      "password": "password123"
+    }
+  ],
+  "leaderboard": {
+    "diamonds": [
+      { "name": "Rowdy_Sajith", "badge": "Grandmaster", "value": 12500 },
+      { "name": "SL_Cobra_King", "badge": "Overlord", "value": 9800 },
+      { "name": "Titan_Gamer_LK", "badge": "Heroic", "value": 8500 },
+      { "name": "Cobra_Tharusha", "badge": "Master", "value": 6200 },
+      { "name": "Saliya_FF", "badge": "Elite Champion", "value": 4500 }
+    ],
+    "accounts": [
+      { "name": "Rowdy_Sajith", "badge": "Titan Lord", "value": 76000 },
+      { "name": "Sithum_YT", "badge": "Overlord", "value": 45000 },
+      { "name": "Dark_Shadow_LK", "badge": "Warlord", "value": 38000 },
+      { "name": "Saliya_FF", "badge": "Master Buyer", "value": 24500 }
+    ]
+  }
+}

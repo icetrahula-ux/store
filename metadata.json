@@ -1,0 +1,6 @@
+{
+  "name": "Rowdy Diamond Store",
+  "description": "Premium Free Fire Account Store and Diamond Top-Up Portal. Admin Dashboard to change prices and manage account listings dynamically.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
